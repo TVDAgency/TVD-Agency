@@ -778,6 +778,22 @@ button {
     opacity: 0.6;
 }
 
+.pricing-guarantee {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--color-accent);
+    text-align: center;
+    justify-content: center;
+}
+
+.pricing-guarantee svg {
+    flex-shrink: 0;
+}
+
 .pricing-founders-note {
     font-size: 0.875rem;
     color: var(--color-text-secondary);
